@@ -1,4 +1,5 @@
-import { ArrowUpRight } from 'lucide-react'
+import { ArrowUpRight, Download } from 'lucide-react'
+import { ContactForm } from '@/components/contact-form'
 
 const PORTFOLIO_URL = 'https://rahul-kumar-portfolio-one.vercel.app'
 
@@ -57,6 +58,21 @@ export function CallingCard() {
             <ArrowUpRight className="size-4 shrink-0" aria-hidden="true" />
             <span className="sr-only">(opens in a new tab)</span>
           </a>
+          <a
+            href="/Rahul_General_CV.pdf"
+            download="Rahul_General_CV.pdf"
+            className="mt-2 inline-flex items-center gap-2 self-start rounded-md border-2 border-primary px-4 py-2 text-sm font-medium text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-card"
+          >
+            <Download className="size-4" aria-hidden="true" />
+            Download CV
+          </a>
+        </div>
+
+        <hr className="border-border" />
+
+        <div className="flex flex-col gap-3">
+          <Label>Send a message</Label>
+          <ContactForm />
         </div>
       </div>
     </main>
